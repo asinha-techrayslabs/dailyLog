@@ -4,3 +4,13 @@ git add fileName.extension fileName.extension fileName.extension
 git reset   To unstage the changes use 
 git add fileName.extension fileName.extension fileName.extension
 git reset 
+
+ To undo last commit but keeps changes in staging area(--soft)
+git commit -m "Incorect Message" 
+git reset --soft HEAD~1
+
+ To undo last commit but unstage changes in working Directory(--mixed)
+git commit -m " Unwanted Message"
+git reset --mixed HEAD~1
+
+
