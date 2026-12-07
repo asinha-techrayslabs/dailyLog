@@ -1,1 +1,6 @@
  -Working on different types of reset.
+ To unstage the changes use 
+git add fileName.extension fileName.extension fileName.extension
+git reset   To unstage the changes use 
+git add fileName.extension fileName.extension fileName.extension
+git reset 
