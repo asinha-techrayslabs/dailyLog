@@ -14,3 +14,10 @@ git commit -m " Unwanted Message"
 git reset --mixed HEAD~1
 
 
+ - Discard changes, reset to last commit (--hard).
+- Discard changes, reset to last commit (--hard).
+git add fileName.extension
+git add fileName.extension
+git reset --hard
+git reset --hard
+
