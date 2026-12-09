@@ -6,5 +6,7 @@
 - Total marks: 3980/4500
 - Overall Performance: 88.4%
 - Every phase had 15 questions, and 1 questions had 4 to 5 questions in them.
+- Started with "Java" on W3 site and another.
+- Completed till Java String Builder.
 
 
