@@ -1,4 +1,9 @@
  # Day 1: Started learning Git
+
+- Create repository in GitHub:
+ gh repo create RepositoryName --public --source=. --remote=origin --push
+- Create PR(Pull Request):
+gh pr create --fill
  
  - Learned init, add, and commit
  
